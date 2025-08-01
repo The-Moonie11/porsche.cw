@@ -1,0 +1,418 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+a {
+  color: inherit;
+}
+
+.first {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.678), rgba(0, 0, 0, 0.342)),
+    url(https://porschewc.netlify.app/2025-porsche-911-cabriolet.avif);
+  background-size: cover;
+}
+
+nav {
+width: 100%;
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 25px 0px;
+  z-index: 6;
+}
+
+.logo {
+  width: 60px;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+ul li a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 20px;
+}
+
+ul li a:hover {
+  color: #907528;
+}
+
+.content {
+  width: 100%;
+  position: absolute;
+  top: 45%;
+  text-align: center;
+}
+
+.content h1 {
+  color: white;
+  margin: 25px;
+  font-size: 50px;
+}
+
+.content p {
+  color: white;
+  margin: 25px;
+}
+
+.content button {
+  width: 200px;
+  padding: 15px 0px;
+  border-radius: 25px;
+  background-color: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.content button:hover {
+  background-color: #662228;
+  color: white;
+  border: 1px solid #662228;
+
+  transition: all 1s;
+}
+
+.second {
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.527), rgba(0, 0, 0, 0.418)),
+    url(https://i.pinimg.com/originals/e8/05/69/e8056909a56b91312be60424fe7e99e4.png);
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.card-main {
+  width: 100%;
+  height: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: aliceblue;
+  padding-top: 100px;
+}
+
+.card-main h1 {
+  display: block;
+}
+
+.card-main p {
+  text-align: center;
+  display: none;
+}
+
+.card:hover .card-main h1 {
+  display: none;
+}
+
+.card:hover .card-main p {
+  display: block;
+}
+
+.card-footer {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-footer button {
+  margin: 10px;
+  width: 150px;
+  padding: 10px;
+  border-radius: 25px;
+  background-color: transparent;
+  color: rgb(255, 255, 255);
+  font-size: 17px;
+}
+
+.card-footer button:first-child:hover {
+  background-color: #314733;
+  border-top-left-radius: 5px;
+  transition: all 0.5s;
+}
+
+.card-footer button:last-child:hover {
+  background-color: #314733;
+  border-top-right-radius: 5px;
+  transition: all 0.5s;
+}
+
+.content p {
+  font-size: 22px;
+}
+
+.card {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/0d/b9/c4/0db9c4001f628de628c8b9cf9c7b1239.jpg);
+  background-size: cover;
+  border-radius: 8px;
+  box-shadow: 5px 9px 9px #ede3de85;
+}
+
+.card:hover {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/7c/2d/ce/7c2dce54be91524824ee015171095967.jpg);
+  background-size: cover;
+}
+
+.two {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/49/6b/b0/496bb089567c7463c8e50812f3d3005f.jpg);
+  background-size: cover;
+  border-radius: 8px;
+  box-shadow: 5px 9px 9px #ede3de85;
+}
+
+.two:hover {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/7c/2d/ce/7c2dce54be91524824ee015171095967.jpg);
+  background-size: cover;
+}
+
+.two:hover .card-main h1 {
+  display: none;
+}
+
+.two:hover .card-main p {
+  display: block;
+}
+
+/* 3 */
+
+.three {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/49/6b/b0/496bb089567c7463c8e50812f3d3005f.jpg);
+  background-size: cover;
+  border-radius: 8px;
+  box-shadow: 5px 9px 9px #ede3de85;
+}
+
+.three:hover {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/7c/2d/ce/7c2dce54be91524824ee015171095967.jpg);
+  background-size: cover;
+}
+
+.three:hover .card-main h1 {
+  display: none;
+}
+
+.three:hover .card-main p {
+  display: block;
+}
+
+/* 4 */
+
+.four {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/9d/12/4e/9d124e32a35c633ffdaa81143756c137.jpg);
+  background-size: cover;
+  border-radius: 8px;
+  box-shadow: 5px 9px 9px #ede3de85;
+}
+
+.four:hover {
+  width: 300px;
+  height: 400px;
+  background-position: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.226), rgba(0, 0, 0, 0.178)),
+    url(https://i.pinimg.com/736x/7c/2d/ce/7c2dce54be91524824ee015171095967.jpg);
+  background-size: cover;
+}
+
+.four:hover .card-main h1 {
+  display: none;
+}
+
+.four:hover .card-main p {
+  display: block;
+}
+
+/* 3333333 */
+.third {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background: linear-gradient(rgba(0, 0, 0, 0.411), rgba(0, 0, 0, 0.568)),
+    url(2025-porsche-911-cabriolet.avif);
+}
+
+.container {
+  width: 1200px;
+  height: 70vh;
+  display: flex;
+  backdrop-filter: blur(6px) saturate(160%);
+  -webkit-backdrop-filter: blur(6px) saturate(160%);
+  background-color: rgba(240, 240, 240, 0.51);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.container div {
+  width: 50%;
+  height: 100%;
+}
+
+.left img {
+  width: 100%;
+  position: relative;
+  top: 85px;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.right p {
+  line-height: 2;
+  font-size: 20px;
+}
+
+.right button {
+  width: 190px;
+  height: 50px;
+  background-color: gray;
+  color: aliceblue;
+  opacity: 0.8;
+  border-radius: 6px;
+}
+
+.right button:hover {
+  opacity: 1;
+}
+
+/* footer */
+.footer {
+  width: 100%;
+  height: 25vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-position: center;
+  background-size: cover;
+  background-color: rgb(10, 10, 37);
+  color: white;
+}
+
+.container div {
+  width: 50%;
+  height: 100%;
+}
+
+.fl {
+  position: relative;
+  left: 240px;
+  line-height: 50px;
+}
+
+.fl p {
+  line-height: 2;
+  font-size: 17px;
+}
+
+.fl div a {
+  position: relative;
+  top: 10px;
+  font-size: 20px;
+  padding: 10px;
+}
+
+.fr i {
+  font-size: 22px;
+}
+
+.fr {
+  position: relative;
+  right: 240px;
+  line-height: 50px;
+}
+i {
+  display: none;
+  color: white;
+  font-size: 29px;
+  justify-content: space-around;
+}
+/* responsive */
+
+@media (max-width: 430px) {
+  ul li {
+    display: none;
+  }
+  i {
+    display: block;
+  }
+  .logo {
+    width: 50px;
+  }
+  .content h1 {
+    font-size: 30px;
+  }
+  .content p {
+    display: none;
+  }
+  .content button {
+    width: 100px;
+  }
+
+  .card,
+  .two,
+  .three,
+  .four {
+    width: 250px;
+  }
+  .third{
+    display: none;
+  }
+  .footer{
+    display: none;
+  }
+  body{
+    background-color: gray;
+  }
+}
